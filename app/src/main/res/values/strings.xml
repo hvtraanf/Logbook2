@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Logbook 2</string>
+
+    <!-- Image Viewer strings -->
+    <string name="app_title">Image Viewer</string>
+    <string name="image_counter">Image %1$d of %2$d</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+    <string name="upload_button">Upload</string>
+    <string name="image_description">Gallery image</string>
+
+    <!-- Location strings -->
+    <string name="location_label">Location: %1$s</string>
+    <string name="location_sample1">res/drawable/sample1</string>
+    <string name="location_sample_1">res/drawable/sample_image_1</string>
+    <string name="location_sample_2">res/drawable/sample_image_2</string>
+    <string name="location_sample_3">res/drawable/sample_image_3</string>
+    <string name="location_sample_4">res/drawable/sample_image_4</string>
+    <string name="location_sample_5">res/drawable/sample_image_5</string>
+
+    <!-- Example location strings for normal image files -->
+    <!-- These would be used if you switched to actual photo files: -->
+    <!--
+    <string name="location_photo1">res/drawable/photo1</string>
+    <string name="location_photo2">res/drawable/photo2</string>
+    <string name="location_photo3">res/drawable/photo3</string>
+    <string name="location_landscape">res/drawable/landscape</string>
+    <string name="location_portrait">res/drawable/portrait</string>
+    -->
+</resources>
